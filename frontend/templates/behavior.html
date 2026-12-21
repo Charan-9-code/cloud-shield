@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% block title %}User Behaviour · CC0502{% endblock %}
+{% block content %}
+  <div class="topbar">
+    <div>
+      <h2>User behaviour analytics</h2>
+      <p class="muted">Tracks login frequency, normal activity hours, historical IPs, behavioral deviations, and 0–100 user risk scores.</p>
+    </div>
+  </div>
+  <section class="panel">
+    <div class="filters">
+      <label>Search user
+        <input id="q" placeholder="User ID or name…">
+      </label>
+      <label>Risk band
+        <select id="risk_level">
+          <option value="">All risk levels</option>
+          <option>Low Risk</option>
+          <option>Medium Risk</option>
+          <option>High Risk</option>
+          <option>Critical Risk</option>
+        </select>
+      </label>
+      <label>Suspicious only
+        <select id="suspicious_only">
+          <option value="">All users</option>
+          <option value="true">Flagged users only</option>
+        </select>
+      </label>
+      <button id="applyFilters" type="button">Apply</button>
+      <button id="clearFilters" class="secondary" type="button">Clear</button>
+    </div>
+  </section>
+  <section class="panel" style="margin-top: 14px;">
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>User ID</th><th>Name</th><th>Logins (Ok / Fail)</th><th>Suspicious</th>
+            <th>Normal hours</th><th>Primary IPs</th><th>Risk score</th><th></th>
+          </tr>
+        </thead>
+        <tbody id="behaviorRows"></tbody>
+      </table>
+    </div>
+    <div class="pager">
+      <button id="prevPage" class="secondary" type="button">Previous</button>
+      <button id="nextPage" class="secondary" type="button">Next</button>
+    </div>
+  </section>
+  <section id="profilePanel" class="panel hidden" style="margin-top: 14px;">
+    <h3 id="profileTitle">User profile</h3>
+    <dl id="profileDetails" class="detail-list"></dl>
+    <h4>Detected deviations from normal behaviour</h4>
+    <ul id="profileDeviations"></ul>
+  </section>
+{% endblock %}
+{% block scripts %}
+  <script src="{{ url_for('static', filename='js/behavior.js') }}"></script>
+{% endblock %}

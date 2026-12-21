@@ -1,0 +1,1082 @@
+[
+  {
+    "event_id": "EVT1001",
+    "user_id": "alice",
+    "timestamp": "2026-12-18T14:00:00Z",
+    "event_type": "Failed Login",
+    "ip_address": "10.0.0.8",
+    "severity": "LOW",
+    "description": "Incorrect password entered"
+  },
+  {
+    "event_id": "EVT1002",
+    "user_id": "alice",
+    "timestamp": "2026-12-18T14:01:00Z",
+    "event_type": "Login Failure",
+    "ip_address": "10.0.0.8",
+    "severity": "LOW",
+    "description": "Incorrect password entered"
+  },
+  {
+    "event_id": "EVT1003",
+    "user_id": "alice",
+    "timestamp": "2026-12-18T14:02:00Z",
+    "event_type": "Unsuccessful Login",
+    "ip_address": "10.0.0.8",
+    "severity": "MEDIUM",
+    "description": "Incorrect password entered"
+  },
+  {
+    "event_id": "EVT1004",
+    "user_id": "alice",
+    "timestamp": "2026-12-18T14:03:00Z",
+    "event_type": "LOGIN_FAILED",
+    "ip_address": "10.0.0.8",
+    "severity": "MEDIUM",
+    "description": "Incorrect password entered"
+  },
+  {
+    "event_id": "EVT1005",
+    "user_id": "alice",
+    "timestamp": "2026-12-18T14:04:00Z",
+    "event_type": "LOGIN_FAILED",
+    "ip_address": "10.0.0.8",
+    "severity": "MEDIUM",
+    "description": "Incorrect password entered"
+  },
+  {
+    "event_id": "EVT1006",
+    "user_id": "alice",
+    "timestamp": "2026-12-18T14:05:00Z",
+    "event_type": "LOGIN_FAILED",
+    "ip_address": "10.0.0.8",
+    "severity": "MEDIUM",
+    "description": "Incorrect password entered"
+  },
+  {
+    "event_id": "EVT1007",
+    "user_id": "david",
+    "timestamp": "2026-12-16T10:00:00Z",
+    "event_type": "LOGIN_FAILED",
+    "ip_address": "192.168.1.42",
+    "severity": "MEDIUM",
+    "description": "Incorrect password entered"
+  },
+  {
+    "event_id": "EVT1008",
+    "user_id": "david",
+    "timestamp": "2026-12-16T10:20:00Z",
+    "event_type": "LOGIN_FAILED",
+    "ip_address": "192.168.1.42",
+    "severity": "MEDIUM",
+    "description": "Incorrect password entered"
+  },
+  {
+    "event_id": "EVT1009",
+    "user_id": "david",
+    "timestamp": "2026-12-16T10:40:00Z",
+    "event_type": "LOGIN_FAILED",
+    "ip_address": "192.168.1.42",
+    "severity": "MEDIUM",
+    "description": "Incorrect password entered"
+  },
+  {
+    "event_id": "EVT1010",
+    "user_id": "david",
+    "timestamp": "2026-12-16T11:00:00Z",
+    "event_type": "LOGIN_FAILED",
+    "ip_address": "192.168.1.42",
+    "severity": "MEDIUM",
+    "description": "Incorrect password entered"
+  },
+  {
+    "event_id": "EVT1011",
+    "user_id": "bob",
+    "timestamp": "2026-12-19T02:14:00Z",
+    "event_type": "UNAUTHORIZED_ACCESS",
+    "ip_address": "203.0.113.10",
+    "severity": "HIGH",
+    "description": "Access to a restricted admin page was denied"
+  },
+  {
+    "event_id": "EVT1012",
+    "user_id": "carol",
+    "timestamp": "2026-12-17T11:05:00Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "203.0.113.50",
+    "severity": "LOW",
+    "description": "User signed in from a new address"
+  },
+  {
+    "event_id": "EVT1013",
+    "user_id": "carol",
+    "timestamp": "2026-12-17T11:06:00Z",
+    "event_type": "Suspicious IP Activity",
+    "ip_address": "203.0.113.50",
+    "severity": "MEDIUM",
+    "description": "Sign-in address is on the suspicious IP list"
+  },
+  {
+    "event_id": "EVT1014",
+    "user_id": "henry",
+    "timestamp": "2026-12-15T08:00:00Z",
+    "event_type": "Password Changed",
+    "ip_address": "172.16.4.12",
+    "severity": "LOW",
+    "description": "Password updated by the account owner"
+  },
+  {
+    "event_id": "EVT1015",
+    "user_id": "john",
+    "timestamp": "2026-12-12T09:30:00Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "192.168.1.10",
+    "severity": "LOW",
+    "description": "User signed in during office hours"
+  },
+  {
+    "event_id": "EVT1016",
+    "user_id": "emma",
+    "timestamp": "2026-12-11T16:45:00Z",
+    "event_type": "PASSWORD_CHANGED",
+    "ip_address": "10.1.1.55",
+    "severity": "LOW",
+    "description": "Password updated by the account owner"
+  },
+  {
+    "event_id": "EVT1017",
+    "user_id": "frank",
+    "timestamp": "2026-12-14T19:12:00Z",
+    "event_type": "SUSPICIOUS_IP_ACTIVITY",
+    "ip_address": "198.51.100.23",
+    "severity": "HIGH",
+    "description": "Activity seen from a watchlisted address"
+  },
+  {
+    "event_id": "EVT1018",
+    "user_id": "irene",
+    "timestamp": "2026-12-20T23:11:00Z",
+    "event_type": "Access Denied",
+    "ip_address": "192.0.2.77",
+    "severity": "MEDIUM",
+    "description": "Access to a restricted report was denied"
+  },
+  {
+    "event_id": "EVT1019",
+    "user_id": "grace",
+    "timestamp": "2026-12-09T07:40:00Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "10.8.0.14",
+    "severity": "LOW",
+    "description": "User signed in during office hours"
+  },
+  {
+    "event_id": "EVT1020",
+    "user_id": "john",
+    "timestamp": "2026-12-21T09:05:00Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "192.168.1.10",
+    "severity": "LOW",
+    "description": "User signed in during office hours"
+  },
+  {
+    "event_id": "EVS00420001",
+    "user_id": "alice",
+    "timestamp": "2026-12-04T00:47:17Z",
+    "event_type": "PASSWORD_CHANGED",
+    "ip_address": "10.0.0.21",
+    "severity": "LOW",
+    "description": "Password updated by the account owner"
+  },
+  {
+    "event_id": "EVS00420002",
+    "user_id": "henry",
+    "timestamp": "2026-12-14T01:01:05Z",
+    "event_type": "LOGIN_FAILED",
+    "ip_address": "192.168.1.10",
+    "severity": "LOW",
+    "description": "Incorrect password entered"
+  },
+  {
+    "event_id": "EVS00420003",
+    "user_id": "david",
+    "timestamp": "2026-12-18T13:14:28Z",
+    "event_type": "SUSPICIOUS_IP_ACTIVITY",
+    "ip_address": "192.0.2.77",
+    "severity": "LOW",
+    "description": "Activity seen from a watchlisted address"
+  },
+  {
+    "event_id": "EVS00420004",
+    "user_id": "bob",
+    "timestamp": "2026-12-06T22:27:21Z",
+    "event_type": "MULTIPLE_FAILED_LOGINS",
+    "ip_address": "198.51.100.23",
+    "severity": "LOW",
+    "description": "Repeated failed sign-in attempts were reported by the source system"
+  },
+  {
+    "event_id": "EVS00420005",
+    "user_id": "emma",
+    "timestamp": "2026-12-11T03:05:24Z",
+    "event_type": "MULTIPLE_FAILED_LOGINS",
+    "ip_address": "203.0.113.50",
+    "severity": "LOW",
+    "description": "Repeated failed sign-in attempts were reported by the source system"
+  },
+  {
+    "event_id": "EVS00420006",
+    "user_id": "alice",
+    "timestamp": "2026-12-09T01:46:29Z",
+    "event_type": "PASSWORD_CHANGED",
+    "ip_address": "10.8.0.14",
+    "severity": "LOW",
+    "description": "Password updated by the account owner"
+  },
+  {
+    "event_id": "EVS00420007",
+    "user_id": "carol",
+    "timestamp": "2026-12-20T11:36:12Z",
+    "event_type": "PASSWORD_CHANGED",
+    "ip_address": "192.168.1.10",
+    "severity": "LOW",
+    "description": "Password updated by the account owner"
+  },
+  {
+    "event_id": "EVS00420008",
+    "user_id": "bob",
+    "timestamp": "2026-12-08T03:24:17Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "10.1.1.55",
+    "severity": "LOW",
+    "description": "User signed in from a known office address"
+  },
+  {
+    "event_id": "EVS00420009",
+    "user_id": "irene",
+    "timestamp": "2026-12-07T21:17:44Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "192.168.1.15",
+    "severity": "LOW",
+    "description": "User signed in during office hours"
+  },
+  {
+    "event_id": "EVS00420010",
+    "user_id": "emma",
+    "timestamp": "2026-12-08T05:29:24Z",
+    "event_type": "LOGIN_FAILED",
+    "ip_address": "172.16.4.30",
+    "severity": "LOW",
+    "description": "Incorrect password entered"
+  },
+  {
+    "event_id": "EVS00420011",
+    "user_id": "emma",
+    "timestamp": "2026-12-02T10:25:17Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "192.0.2.77",
+    "severity": "LOW",
+    "description": "User signed in during office hours"
+  },
+  {
+    "event_id": "EVS00420012",
+    "user_id": "david",
+    "timestamp": "2026-12-16T12:56:58Z",
+    "event_type": "PASSWORD_CHANGED",
+    "ip_address": "10.0.0.21",
+    "severity": "LOW",
+    "description": "Password updated by the account owner"
+  },
+  {
+    "event_id": "EVS00420013",
+    "user_id": "emma",
+    "timestamp": "2026-12-18T17:16:47Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "10.8.0.14",
+    "severity": "LOW",
+    "description": "User signed in during office hours"
+  },
+  {
+    "event_id": "EVS00420014",
+    "user_id": "bob",
+    "timestamp": "2026-12-17T15:05:48Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "203.0.113.50",
+    "severity": "LOW",
+    "description": "User signed in during office hours"
+  },
+  {
+    "event_id": "EVS00420015",
+    "user_id": "frank",
+    "timestamp": "2026-12-14T19:04:24Z",
+    "event_type": "UNAUTHORIZED_ACCESS",
+    "ip_address": "203.0.113.10",
+    "severity": "LOW",
+    "description": "Access to a restricted report was denied"
+  },
+  {
+    "event_id": "EVS00420016",
+    "user_id": "henry",
+    "timestamp": "2026-12-09T17:55:00Z",
+    "event_type": "LOGIN_FAILED",
+    "ip_address": "192.168.1.15",
+    "severity": "LOW",
+    "description": "Sign-in was rejected"
+  },
+  {
+    "event_id": "EVS00420017",
+    "user_id": "grace",
+    "timestamp": "2026-12-11T03:18:27Z",
+    "event_type": "MULTIPLE_FAILED_LOGINS",
+    "ip_address": "203.0.113.50",
+    "severity": "LOW",
+    "description": "Repeated failed sign-in attempts were reported by the source system"
+  },
+  {
+    "event_id": "EVS00420018",
+    "user_id": "alice",
+    "timestamp": "2026-12-09T16:48:11Z",
+    "event_type": "SUSPICIOUS_IP_ACTIVITY",
+    "ip_address": "192.0.2.77",
+    "severity": "LOW",
+    "description": "Activity seen from a watchlisted address"
+  },
+  {
+    "event_id": "EVS00420019",
+    "user_id": "henry",
+    "timestamp": "2026-12-17T19:12:09Z",
+    "event_type": "PASSWORD_CHANGED",
+    "ip_address": "10.0.0.21",
+    "severity": "LOW",
+    "description": "Password updated by the account owner"
+  },
+  {
+    "event_id": "EVS00420020",
+    "user_id": "carol",
+    "timestamp": "2026-12-11T15:01:07Z",
+    "event_type": "LOGIN_FAILED",
+    "ip_address": "192.168.10.4",
+    "severity": "LOW",
+    "description": "Incorrect password entered"
+  },
+  {
+    "event_id": "EVS00420021",
+    "user_id": "henry",
+    "timestamp": "2026-12-19T02:05:46Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "192.168.1.15",
+    "severity": "LOW",
+    "description": "User signed in during office hours"
+  },
+  {
+    "event_id": "EVS00420022",
+    "user_id": "carol",
+    "timestamp": "2026-12-16T17:10:16Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "10.8.0.14",
+    "severity": "LOW",
+    "description": "User signed in during office hours"
+  },
+  {
+    "event_id": "EVS00420023",
+    "user_id": "grace",
+    "timestamp": "2026-12-10T12:42:41Z",
+    "event_type": "SUSPICIOUS_IP_ACTIVITY",
+    "ip_address": "198.51.100.23",
+    "severity": "LOW",
+    "description": "Activity seen from a watchlisted address"
+  },
+  {
+    "event_id": "EVS00420024",
+    "user_id": "carol",
+    "timestamp": "2026-12-08T07:04:21Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "192.0.2.77",
+    "severity": "LOW",
+    "description": "User signed in during office hours"
+  },
+  {
+    "event_id": "EVS00420025",
+    "user_id": "emma",
+    "timestamp": "2026-12-03T22:40:03Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "192.168.1.10",
+    "severity": "LOW",
+    "description": "User signed in during office hours"
+  },
+  {
+    "event_id": "EVS00420026",
+    "user_id": "irene",
+    "timestamp": "2026-12-08T08:42:31Z",
+    "event_type": "LOGIN_FAILED",
+    "ip_address": "10.0.0.21",
+    "severity": "LOW",
+    "description": "Sign-in was rejected"
+  },
+  {
+    "event_id": "EVS00420027",
+    "user_id": "emma",
+    "timestamp": "2026-12-16T13:12:06Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "10.8.0.14",
+    "severity": "LOW",
+    "description": "User signed in from a known office address"
+  },
+  {
+    "event_id": "EVS00420028",
+    "user_id": "john",
+    "timestamp": "2026-12-15T23:03:43Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "192.168.1.15",
+    "severity": "LOW",
+    "description": "User signed in from a known office address"
+  },
+  {
+    "event_id": "EVS00420029",
+    "user_id": "henry",
+    "timestamp": "2026-12-11T03:15:12Z",
+    "event_type": "SUSPICIOUS_IP_ACTIVITY",
+    "ip_address": "203.0.113.50",
+    "severity": "LOW",
+    "description": "Activity seen from a watchlisted address"
+  },
+  {
+    "event_id": "EVS00420030",
+    "user_id": "grace",
+    "timestamp": "2026-12-14T05:17:29Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "192.168.1.15",
+    "severity": "LOW",
+    "description": "User signed in during office hours"
+  },
+  {
+    "event_id": "EVS00420031",
+    "user_id": "bob",
+    "timestamp": "2026-12-18T00:05:59Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "172.16.4.30",
+    "severity": "LOW",
+    "description": "User signed in from a known office address"
+  },
+  {
+    "event_id": "EVS00420032",
+    "user_id": "frank",
+    "timestamp": "2026-12-16T06:55:25Z",
+    "event_type": "LOGIN_FAILED",
+    "ip_address": "10.0.0.21",
+    "severity": "LOW",
+    "description": "Incorrect password entered"
+  },
+  {
+    "event_id": "EVS00420033",
+    "user_id": "bob",
+    "timestamp": "2026-12-09T14:18:27Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "172.16.4.12",
+    "severity": "LOW",
+    "description": "User signed in during office hours"
+  },
+  {
+    "event_id": "EVS00420034",
+    "user_id": "john",
+    "timestamp": "2026-12-07T01:37:47Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "10.1.1.55",
+    "severity": "LOW",
+    "description": "User signed in during office hours"
+  },
+  {
+    "event_id": "EVS00420035",
+    "user_id": "henry",
+    "timestamp": "2026-12-16T16:58:54Z",
+    "event_type": "LOGIN_FAILED",
+    "ip_address": "192.168.1.10",
+    "severity": "LOW",
+    "description": "Incorrect password entered"
+  },
+  {
+    "event_id": "EVS00420036",
+    "user_id": "alice",
+    "timestamp": "2026-12-03T19:04:43Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "10.8.0.14",
+    "severity": "LOW",
+    "description": "User signed in during office hours"
+  },
+  {
+    "event_id": "EVS00420037",
+    "user_id": "david",
+    "timestamp": "2026-12-20T01:39:05Z",
+    "event_type": "LOGIN_FAILED",
+    "ip_address": "10.1.1.55",
+    "severity": "LOW",
+    "description": "Incorrect password entered"
+  },
+  {
+    "event_id": "EVS00420038",
+    "user_id": "bob",
+    "timestamp": "2026-12-11T07:16:25Z",
+    "event_type": "UNAUTHORIZED_ACCESS",
+    "ip_address": "203.0.113.10",
+    "severity": "LOW",
+    "description": "Access to a restricted report was denied"
+  },
+  {
+    "event_id": "EVS00420039",
+    "user_id": "alice",
+    "timestamp": "2026-12-11T02:00:29Z",
+    "event_type": "LOGIN_FAILED",
+    "ip_address": "192.168.1.15",
+    "severity": "LOW",
+    "description": "Incorrect password entered"
+  },
+  {
+    "event_id": "EVS00420040",
+    "user_id": "emma",
+    "timestamp": "2026-12-09T04:59:22Z",
+    "event_type": "LOGIN_FAILED",
+    "ip_address": "172.16.4.30",
+    "severity": "LOW",
+    "description": "Sign-in was rejected"
+  },
+  {
+    "event_id": "EVS00420041",
+    "user_id": "henry",
+    "timestamp": "2026-12-15T17:45:19Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "192.168.1.10",
+    "severity": "LOW",
+    "description": "User signed in from a known office address"
+  },
+  {
+    "event_id": "EVS00420042",
+    "user_id": "david",
+    "timestamp": "2026-12-04T04:16:07Z",
+    "event_type": "PASSWORD_CHANGED",
+    "ip_address": "10.0.0.21",
+    "severity": "LOW",
+    "description": "Password updated by the account owner"
+  },
+  {
+    "event_id": "EVS00420043",
+    "user_id": "henry",
+    "timestamp": "2026-12-07T22:21:13Z",
+    "event_type": "PASSWORD_CHANGED",
+    "ip_address": "192.168.10.4",
+    "severity": "LOW",
+    "description": "Password updated by the account owner"
+  },
+  {
+    "event_id": "EVS00420044",
+    "user_id": "john",
+    "timestamp": "2026-12-02T02:40:27Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "192.168.1.10",
+    "severity": "LOW",
+    "description": "User signed in from a known office address"
+  },
+  {
+    "event_id": "EVS00420045",
+    "user_id": "grace",
+    "timestamp": "2026-12-05T20:16:10Z",
+    "event_type": "MULTIPLE_FAILED_LOGINS",
+    "ip_address": "192.0.2.77",
+    "severity": "LOW",
+    "description": "Repeated failed sign-in attempts were reported by the source system"
+  },
+  {
+    "event_id": "EVS00420046",
+    "user_id": "henry",
+    "timestamp": "2026-12-01T03:04:56Z",
+    "event_type": "LOGIN_FAILED",
+    "ip_address": "10.0.0.21",
+    "severity": "LOW",
+    "description": "Incorrect password entered"
+  },
+  {
+    "event_id": "EVS00420047",
+    "user_id": "emma",
+    "timestamp": "2026-12-19T17:09:27Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "192.168.10.4",
+    "severity": "LOW",
+    "description": "User signed in during office hours"
+  },
+  {
+    "event_id": "EVS00420048",
+    "user_id": "irene",
+    "timestamp": "2026-12-07T21:15:42Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "10.8.0.14",
+    "severity": "LOW",
+    "description": "User signed in during office hours"
+  },
+  {
+    "event_id": "EVS00420049",
+    "user_id": "emma",
+    "timestamp": "2026-12-06T05:56:26Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "192.0.2.77",
+    "severity": "LOW",
+    "description": "User signed in from a known office address"
+  },
+  {
+    "event_id": "EVS00420050",
+    "user_id": "alice",
+    "timestamp": "2026-12-08T08:10:50Z",
+    "event_type": "UNAUTHORIZED_ACCESS",
+    "ip_address": "203.0.113.10",
+    "severity": "LOW",
+    "description": "Access to a restricted report was denied"
+  },
+  {
+    "event_id": "EVS00420051",
+    "user_id": "david",
+    "timestamp": "2026-12-16T07:12:52Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "10.1.1.55",
+    "severity": "LOW",
+    "description": "User signed in during office hours"
+  },
+  {
+    "event_id": "EVS00420052",
+    "user_id": "david",
+    "timestamp": "2026-12-01T21:12:25Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "192.168.1.15",
+    "severity": "LOW",
+    "description": "User signed in from a known office address"
+  },
+  {
+    "event_id": "EVS00420053",
+    "user_id": "alice",
+    "timestamp": "2026-12-17T12:43:53Z",
+    "event_type": "PASSWORD_CHANGED",
+    "ip_address": "192.168.1.10",
+    "severity": "LOW",
+    "description": "Password updated by the account owner"
+  },
+  {
+    "event_id": "EVS00420054",
+    "user_id": "emma",
+    "timestamp": "2026-12-19T08:02:06Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "10.1.1.55",
+    "severity": "LOW",
+    "description": "User signed in from a known office address"
+  },
+  {
+    "event_id": "EVS00420055",
+    "user_id": "john",
+    "timestamp": "2026-12-17T03:24:57Z",
+    "event_type": "PASSWORD_CHANGED",
+    "ip_address": "192.168.10.4",
+    "severity": "LOW",
+    "description": "Password updated by the account owner"
+  },
+  {
+    "event_id": "EVS00420056",
+    "user_id": "emma",
+    "timestamp": "2026-12-17T17:43:46Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "172.16.4.30",
+    "severity": "LOW",
+    "description": "User signed in from a known office address"
+  },
+  {
+    "event_id": "EVS00420057",
+    "user_id": "henry",
+    "timestamp": "2026-12-11T19:20:42Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "192.168.10.4",
+    "severity": "LOW",
+    "description": "User signed in from a known office address"
+  },
+  {
+    "event_id": "EVS00420058",
+    "user_id": "david",
+    "timestamp": "2026-12-14T10:25:44Z",
+    "event_type": "UNAUTHORIZED_ACCESS",
+    "ip_address": "203.0.113.10",
+    "severity": "LOW",
+    "description": "Access to a restricted admin page was denied"
+  },
+  {
+    "event_id": "EVS00420059",
+    "user_id": "irene",
+    "timestamp": "2026-12-14T21:24:43Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "10.0.0.21",
+    "severity": "LOW",
+    "description": "User signed in from a known office address"
+  },
+  {
+    "event_id": "EVS00420060",
+    "user_id": "grace",
+    "timestamp": "2026-12-18T00:19:18Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "10.1.1.55",
+    "severity": "LOW",
+    "description": "User signed in from a known office address"
+  },
+  {
+    "event_id": "EVS00420061",
+    "user_id": "alice",
+    "timestamp": "2026-12-07T16:30:50Z",
+    "event_type": "LOGIN_FAILED",
+    "ip_address": "10.0.0.21",
+    "severity": "LOW",
+    "description": "Sign-in was rejected"
+  },
+  {
+    "event_id": "EVS00420062",
+    "user_id": "david",
+    "timestamp": "2026-12-20T10:05:52Z",
+    "event_type": "LOGIN_FAILED",
+    "ip_address": "172.16.4.30",
+    "severity": "LOW",
+    "description": "Incorrect password entered"
+  },
+  {
+    "event_id": "EVS00420063",
+    "user_id": "grace",
+    "timestamp": "2026-12-05T00:02:15Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "192.168.1.15",
+    "severity": "LOW",
+    "description": "User signed in from a known office address"
+  },
+  {
+    "event_id": "EVS00420064",
+    "user_id": "carol",
+    "timestamp": "2026-12-19T06:45:44Z",
+    "event_type": "PASSWORD_CHANGED",
+    "ip_address": "10.8.0.14",
+    "severity": "LOW",
+    "description": "Password updated by the account owner"
+  },
+  {
+    "event_id": "EVS00420065",
+    "user_id": "john",
+    "timestamp": "2026-12-01T03:49:27Z",
+    "event_type": "PASSWORD_CHANGED",
+    "ip_address": "172.16.4.12",
+    "severity": "LOW",
+    "description": "Password updated by the account owner"
+  },
+  {
+    "event_id": "EVS00420066",
+    "user_id": "grace",
+    "timestamp": "2026-12-15T04:51:29Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "10.1.1.55",
+    "severity": "LOW",
+    "description": "User signed in from a known office address"
+  },
+  {
+    "event_id": "EVS00420067",
+    "user_id": "carol",
+    "timestamp": "2026-12-15T05:47:55Z",
+    "event_type": "LOGIN_FAILED",
+    "ip_address": "192.168.10.4",
+    "severity": "LOW",
+    "description": "Sign-in was rejected"
+  },
+  {
+    "event_id": "EVS00420068",
+    "user_id": "grace",
+    "timestamp": "2026-12-17T15:40:15Z",
+    "event_type": "MULTIPLE_FAILED_LOGINS",
+    "ip_address": "198.51.100.23",
+    "severity": "LOW",
+    "description": "Repeated failed sign-in attempts were reported by the source system"
+  },
+  {
+    "event_id": "EVS00420069",
+    "user_id": "henry",
+    "timestamp": "2026-12-10T07:17:21Z",
+    "event_type": "SUSPICIOUS_IP_ACTIVITY",
+    "ip_address": "198.51.100.23",
+    "severity": "LOW",
+    "description": "Activity seen from a watchlisted address"
+  },
+  {
+    "event_id": "EVS00420070",
+    "user_id": "alice",
+    "timestamp": "2026-12-05T07:24:44Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "172.16.4.30",
+    "severity": "LOW",
+    "description": "User signed in from a known office address"
+  },
+  {
+    "event_id": "EVS00420071",
+    "user_id": "frank",
+    "timestamp": "2026-12-11T17:29:26Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "198.51.100.23",
+    "severity": "LOW",
+    "description": "User signed in during office hours"
+  },
+  {
+    "event_id": "EVS00420072",
+    "user_id": "david",
+    "timestamp": "2026-12-19T12:30:00Z",
+    "event_type": "MULTIPLE_FAILED_LOGINS",
+    "ip_address": "198.51.100.23",
+    "severity": "LOW",
+    "description": "Repeated failed sign-in attempts were reported by the source system"
+  },
+  {
+    "event_id": "EVS00420073",
+    "user_id": "grace",
+    "timestamp": "2026-12-18T23:47:34Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "172.16.4.30",
+    "severity": "LOW",
+    "description": "User signed in during office hours"
+  },
+  {
+    "event_id": "EVS00420074",
+    "user_id": "bob",
+    "timestamp": "2026-12-14T15:01:24Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "10.8.0.14",
+    "severity": "LOW",
+    "description": "User signed in from a known office address"
+  },
+  {
+    "event_id": "EVS00420075",
+    "user_id": "alice",
+    "timestamp": "2026-12-20T17:01:58Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "192.168.1.10",
+    "severity": "LOW",
+    "description": "User signed in from a known office address"
+  },
+  {
+    "event_id": "EVS00420076",
+    "user_id": "grace",
+    "timestamp": "2026-12-15T05:03:16Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "172.16.4.30",
+    "severity": "LOW",
+    "description": "User signed in from a known office address"
+  },
+  {
+    "event_id": "EVS00420077",
+    "user_id": "grace",
+    "timestamp": "2026-12-13T08:48:53Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "192.168.1.15",
+    "severity": "LOW",
+    "description": "User signed in during office hours"
+  },
+  {
+    "event_id": "EVS00420078",
+    "user_id": "alice",
+    "timestamp": "2026-12-18T01:22:14Z",
+    "event_type": "SUSPICIOUS_IP_ACTIVITY",
+    "ip_address": "192.0.2.77",
+    "severity": "LOW",
+    "description": "Activity seen from a watchlisted address"
+  },
+  {
+    "event_id": "EVS00420079",
+    "user_id": "irene",
+    "timestamp": "2026-12-01T07:12:53Z",
+    "event_type": "MULTIPLE_FAILED_LOGINS",
+    "ip_address": "203.0.113.50",
+    "severity": "LOW",
+    "description": "Repeated failed sign-in attempts were reported by the source system"
+  },
+  {
+    "event_id": "EVS00420080",
+    "user_id": "grace",
+    "timestamp": "2026-12-05T15:42:07Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "172.16.4.30",
+    "severity": "LOW",
+    "description": "User signed in from a known office address"
+  },
+  {
+    "event_id": "EVS00420081",
+    "user_id": "alice",
+    "timestamp": "2026-12-12T05:38:38Z",
+    "event_type": "MULTIPLE_FAILED_LOGINS",
+    "ip_address": "192.0.2.77",
+    "severity": "LOW",
+    "description": "Repeated failed sign-in attempts were reported by the source system"
+  },
+  {
+    "event_id": "EVS00420082",
+    "user_id": "frank",
+    "timestamp": "2026-12-04T18:01:59Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "10.8.0.14",
+    "severity": "LOW",
+    "description": "User signed in during office hours"
+  },
+  {
+    "event_id": "EVS00420083",
+    "user_id": "irene",
+    "timestamp": "2026-12-19T22:53:40Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "192.168.10.4",
+    "severity": "LOW",
+    "description": "User signed in during office hours"
+  },
+  {
+    "event_id": "EVS00420084",
+    "user_id": "henry",
+    "timestamp": "2026-12-02T11:34:27Z",
+    "event_type": "LOGIN_FAILED",
+    "ip_address": "192.168.1.15",
+    "severity": "LOW",
+    "description": "Sign-in was rejected"
+  },
+  {
+    "event_id": "EVS00420085",
+    "user_id": "bob",
+    "timestamp": "2026-12-14T15:06:27Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "172.16.4.12",
+    "severity": "LOW",
+    "description": "User signed in from a known office address"
+  },
+  {
+    "event_id": "EVS00420086",
+    "user_id": "grace",
+    "timestamp": "2026-12-17T20:17:39Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "172.16.4.12",
+    "severity": "LOW",
+    "description": "User signed in from a known office address"
+  },
+  {
+    "event_id": "EVS00420087",
+    "user_id": "alice",
+    "timestamp": "2026-12-19T08:20:54Z",
+    "event_type": "SUSPICIOUS_IP_ACTIVITY",
+    "ip_address": "203.0.113.50",
+    "severity": "LOW",
+    "description": "Activity seen from a watchlisted address"
+  },
+  {
+    "event_id": "EVS00420088",
+    "user_id": "john",
+    "timestamp": "2026-12-08T14:36:39Z",
+    "event_type": "LOGIN_FAILED",
+    "ip_address": "10.1.1.55",
+    "severity": "LOW",
+    "description": "Sign-in was rejected"
+  },
+  {
+    "event_id": "EVS00420089",
+    "user_id": "david",
+    "timestamp": "2026-12-06T15:13:22Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "10.1.1.55",
+    "severity": "LOW",
+    "description": "User signed in from a known office address"
+  },
+  {
+    "event_id": "EVS00420090",
+    "user_id": "grace",
+    "timestamp": "2026-12-01T16:12:05Z",
+    "event_type": "LOGIN_FAILED",
+    "ip_address": "10.8.0.14",
+    "severity": "LOW",
+    "description": "Incorrect password entered"
+  },
+  {
+    "event_id": "EVS00420091",
+    "user_id": "grace",
+    "timestamp": "2026-12-16T20:45:31Z",
+    "event_type": "UNAUTHORIZED_ACCESS",
+    "ip_address": "203.0.113.10",
+    "severity": "LOW",
+    "description": "Access to a restricted admin page was denied"
+  },
+  {
+    "event_id": "EVS00420092",
+    "user_id": "grace",
+    "timestamp": "2026-12-10T07:25:44Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "10.1.1.55",
+    "severity": "LOW",
+    "description": "User signed in from a known office address"
+  },
+  {
+    "event_id": "EVS00420093",
+    "user_id": "david",
+    "timestamp": "2026-12-18T10:22:44Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "192.168.10.4",
+    "severity": "LOW",
+    "description": "User signed in during office hours"
+  },
+  {
+    "event_id": "EVS00420094",
+    "user_id": "carol",
+    "timestamp": "2026-12-07T10:07:47Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "10.0.0.21",
+    "severity": "LOW",
+    "description": "User signed in during office hours"
+  },
+  {
+    "event_id": "EVS00420095",
+    "user_id": "irene",
+    "timestamp": "2026-12-16T08:46:37Z",
+    "event_type": "SUSPICIOUS_IP_ACTIVITY",
+    "ip_address": "192.0.2.77",
+    "severity": "LOW",
+    "description": "Activity seen from a watchlisted address"
+  },
+  {
+    "event_id": "EVS00420096",
+    "user_id": "henry",
+    "timestamp": "2026-12-07T09:14:23Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "192.168.1.10",
+    "severity": "LOW",
+    "description": "User signed in during office hours"
+  },
+  {
+    "event_id": "EVS00420097",
+    "user_id": "grace",
+    "timestamp": "2026-12-02T01:35:18Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "10.0.0.21",
+    "severity": "LOW",
+    "description": "User signed in during office hours"
+  },
+  {
+    "event_id": "EVS00420098",
+    "user_id": "john",
+    "timestamp": "2026-12-19T09:30:30Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "10.0.0.21",
+    "severity": "LOW",
+    "description": "User signed in from a known office address"
+  },
+  {
+    "event_id": "EVS00420099",
+    "user_id": "john",
+    "timestamp": "2026-12-04T02:25:31Z",
+    "event_type": "LOGIN_FAILED",
+    "ip_address": "192.0.2.77",
+    "severity": "LOW",
+    "description": "Incorrect password entered"
+  },
+  {
+    "event_id": "EVS00420100",
+    "user_id": "irene",
+    "timestamp": "2026-12-19T09:05:15Z",
+    "event_type": "LOGIN_SUCCESS",
+    "ip_address": "10.8.0.14",
+    "severity": "LOW",
+    "description": "User signed in during office hours"
+  }
+]

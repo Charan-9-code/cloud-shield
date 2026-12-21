@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block title %}Event details · CC0502{% endblock %}
+{% block content %}
+  <div class="topbar">
+    <div>
+      <h2>Event details</h2>
+      <p class="muted">Normalized fields, the detection reason, and the original uploaded record.</p>
+    </div>
+    <a class="button secondary" href="/timeline">Back to timeline</a>
+  </div>
+  <section class="panel" id="detailPanel" data-user="{{ user_id }}" data-event="{{ event_id }}">
+    <p id="detailStatus" class="muted">Loading event…</p>
+    <dl id="detailList" class="detail-list"></dl>
+    <h3>Original event</h3>
+    <pre id="originalEvent">{}</pre>
+  </section>
+{% endblock %}
+{% block scripts %}
+  <script>
+    document.addEventListener("DOMContentLoaded", async function () {
+      const panel = document.getElementById("detailPanel");
+      const status = document.getElementById("detailStatus");
+      try {
+        const event = await api("/api/events/" + encodeURIComponent(panel.dataset.user) + "/" + encodeURIComponent(panel.dataset.event));
+        status.textContent = "";
+        const rows = [
+          ["Event ID", event.event_id],
+          ["User ID", event.user_id],
+          ["Timestamp", formatTime(event.timestamp)],
+          ["Event type", event.event_type],
+          ["IP address", event.ip_address],
+          ["Severity", event.severity],
+          ["Description", event.description],
+          ["Detection reason", event.detection_reason],
+          ["Source", event.source],
+          ["Notification", event.notification_status],
+          ["Alert ID", event.alert_id || "None"]
+        ];
+        document.getElementById("detailList").innerHTML = rows.map(function (row) {
+          return "<dt>" + row[0] + "</dt><dd>" + String(row[1] || "").replace(/&/g, "&amp;").replace(/</g, "&lt;") + "</dd>";
+        }).join("");
+        document.getElementById("originalEvent").textContent = JSON.stringify(event.original_event || {}, null, 2);
+      } catch (error) {
+        status.textContent = error.message;
+      }
+    });
+  </script>
+{% endblock %}

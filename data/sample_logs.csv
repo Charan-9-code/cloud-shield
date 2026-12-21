@@ -1,0 +1,121 @@
+event_id,user_id,timestamp,event_type,ip_address,severity,description
+EVT1001,alice,2026-12-18T14:00:00Z,Failed Login,10.0.0.8,LOW,Incorrect password entered
+EVT1002,alice,2026-12-18T14:01:00Z,Login Failure,10.0.0.8,LOW,Incorrect password entered
+EVT1003,alice,2026-12-18T14:02:00Z,Unsuccessful Login,10.0.0.8,MEDIUM,Incorrect password entered
+EVT1004,alice,2026-12-18T14:03:00Z,LOGIN_FAILED,10.0.0.8,MEDIUM,Incorrect password entered
+EVT1005,alice,2026-12-18T14:04:00Z,LOGIN_FAILED,10.0.0.8,MEDIUM,Incorrect password entered
+EVT1006,alice,2026-12-18T14:05:00Z,LOGIN_FAILED,10.0.0.8,MEDIUM,Incorrect password entered
+EVT1007,david,2026-12-16T10:00:00Z,LOGIN_FAILED,192.168.1.42,MEDIUM,Incorrect password entered
+EVT1008,david,2026-12-16T10:20:00Z,LOGIN_FAILED,192.168.1.42,MEDIUM,Incorrect password entered
+EVT1009,david,2026-12-16T10:40:00Z,LOGIN_FAILED,192.168.1.42,MEDIUM,Incorrect password entered
+EVT1010,david,2026-12-16T11:00:00Z,LOGIN_FAILED,192.168.1.42,MEDIUM,Incorrect password entered
+EVT1011,bob,2026-12-19T02:14:00Z,UNAUTHORIZED_ACCESS,203.0.113.10,HIGH,Access to a restricted admin page was denied
+EVT1012,carol,2026-12-17T11:05:00Z,LOGIN_SUCCESS,203.0.113.50,LOW,User signed in from a new address
+EVT1013,carol,2026-12-17T11:06:00Z,Suspicious IP Activity,203.0.113.50,MEDIUM,Sign-in address is on the suspicious IP list
+EVT1014,henry,2026-12-15T08:00:00Z,Password Changed,172.16.4.12,LOW,Password updated by the account owner
+EVT1015,john,2026-12-12T09:30:00Z,LOGIN_SUCCESS,192.168.1.10,LOW,User signed in during office hours
+EVT1016,emma,2026-12-11T16:45:00Z,PASSWORD_CHANGED,10.1.1.55,LOW,Password updated by the account owner
+EVT1017,frank,2026-12-14T19:12:00Z,SUSPICIOUS_IP_ACTIVITY,198.51.100.23,HIGH,Activity seen from a watchlisted address
+EVT1018,irene,2026-12-20T23:11:00Z,Access Denied,192.0.2.77,MEDIUM,Access to a restricted report was denied
+EVT1019,grace,2026-12-09T07:40:00Z,LOGIN_SUCCESS,10.8.0.14,LOW,User signed in during office hours
+EVT1020,john,2026-12-21T09:05:00Z,LOGIN_SUCCESS,192.168.1.10,LOW,User signed in during office hours
+EVS00420001,alice,2026-12-04T00:47:17Z,PASSWORD_CHANGED,10.0.0.21,LOW,Password updated by the account owner
+EVS00420002,henry,2026-12-14T01:01:05Z,LOGIN_FAILED,192.168.1.10,LOW,Incorrect password entered
+EVS00420003,david,2026-12-18T13:14:28Z,SUSPICIOUS_IP_ACTIVITY,192.0.2.77,LOW,Activity seen from a watchlisted address
+EVS00420004,bob,2026-12-06T22:27:21Z,MULTIPLE_FAILED_LOGINS,198.51.100.23,LOW,Repeated failed sign-in attempts were reported by the source system
+EVS00420005,emma,2026-12-11T03:05:24Z,MULTIPLE_FAILED_LOGINS,203.0.113.50,LOW,Repeated failed sign-in attempts were reported by the source system
+EVS00420006,alice,2026-12-09T01:46:29Z,PASSWORD_CHANGED,10.8.0.14,LOW,Password updated by the account owner
+EVS00420007,carol,2026-12-20T11:36:12Z,PASSWORD_CHANGED,192.168.1.10,LOW,Password updated by the account owner
+EVS00420008,bob,2026-12-08T03:24:17Z,LOGIN_SUCCESS,10.1.1.55,LOW,User signed in from a known office address
+EVS00420009,irene,2026-12-07T21:17:44Z,LOGIN_SUCCESS,192.168.1.15,LOW,User signed in during office hours
+EVS00420010,emma,2026-12-08T05:29:24Z,LOGIN_FAILED,172.16.4.30,LOW,Incorrect password entered
+EVS00420011,emma,2026-12-02T10:25:17Z,LOGIN_SUCCESS,192.0.2.77,LOW,User signed in during office hours
+EVS00420012,david,2026-12-16T12:56:58Z,PASSWORD_CHANGED,10.0.0.21,LOW,Password updated by the account owner
+EVS00420013,emma,2026-12-18T17:16:47Z,LOGIN_SUCCESS,10.8.0.14,LOW,User signed in during office hours
+EVS00420014,bob,2026-12-17T15:05:48Z,LOGIN_SUCCESS,203.0.113.50,LOW,User signed in during office hours
+EVS00420015,frank,2026-12-14T19:04:24Z,UNAUTHORIZED_ACCESS,203.0.113.10,LOW,Access to a restricted report was denied
+EVS00420016,henry,2026-12-09T17:55:00Z,LOGIN_FAILED,192.168.1.15,LOW,Sign-in was rejected
+EVS00420017,grace,2026-12-11T03:18:27Z,MULTIPLE_FAILED_LOGINS,203.0.113.50,LOW,Repeated failed sign-in attempts were reported by the source system
+EVS00420018,alice,2026-12-09T16:48:11Z,SUSPICIOUS_IP_ACTIVITY,192.0.2.77,LOW,Activity seen from a watchlisted address
+EVS00420019,henry,2026-12-17T19:12:09Z,PASSWORD_CHANGED,10.0.0.21,LOW,Password updated by the account owner
+EVS00420020,carol,2026-12-11T15:01:07Z,LOGIN_FAILED,192.168.10.4,LOW,Incorrect password entered
+EVS00420021,henry,2026-12-19T02:05:46Z,LOGIN_SUCCESS,192.168.1.15,LOW,User signed in during office hours
+EVS00420022,carol,2026-12-16T17:10:16Z,LOGIN_SUCCESS,10.8.0.14,LOW,User signed in during office hours
+EVS00420023,grace,2026-12-10T12:42:41Z,SUSPICIOUS_IP_ACTIVITY,198.51.100.23,LOW,Activity seen from a watchlisted address
+EVS00420024,carol,2026-12-08T07:04:21Z,LOGIN_SUCCESS,192.0.2.77,LOW,User signed in during office hours
+EVS00420025,emma,2026-12-03T22:40:03Z,LOGIN_SUCCESS,192.168.1.10,LOW,User signed in during office hours
+EVS00420026,irene,2026-12-08T08:42:31Z,LOGIN_FAILED,10.0.0.21,LOW,Sign-in was rejected
+EVS00420027,emma,2026-12-16T13:12:06Z,LOGIN_SUCCESS,10.8.0.14,LOW,User signed in from a known office address
+EVS00420028,john,2026-12-15T23:03:43Z,LOGIN_SUCCESS,192.168.1.15,LOW,User signed in from a known office address
+EVS00420029,henry,2026-12-11T03:15:12Z,SUSPICIOUS_IP_ACTIVITY,203.0.113.50,LOW,Activity seen from a watchlisted address
+EVS00420030,grace,2026-12-14T05:17:29Z,LOGIN_SUCCESS,192.168.1.15,LOW,User signed in during office hours
+EVS00420031,bob,2026-12-18T00:05:59Z,LOGIN_SUCCESS,172.16.4.30,LOW,User signed in from a known office address
+EVS00420032,frank,2026-12-16T06:55:25Z,LOGIN_FAILED,10.0.0.21,LOW,Incorrect password entered
+EVS00420033,bob,2026-12-09T14:18:27Z,LOGIN_SUCCESS,172.16.4.12,LOW,User signed in during office hours
+EVS00420034,john,2026-12-07T01:37:47Z,LOGIN_SUCCESS,10.1.1.55,LOW,User signed in during office hours
+EVS00420035,henry,2026-12-16T16:58:54Z,LOGIN_FAILED,192.168.1.10,LOW,Incorrect password entered
+EVS00420036,alice,2026-12-03T19:04:43Z,LOGIN_SUCCESS,10.8.0.14,LOW,User signed in during office hours
+EVS00420037,david,2026-12-20T01:39:05Z,LOGIN_FAILED,10.1.1.55,LOW,Incorrect password entered
+EVS00420038,bob,2026-12-11T07:16:25Z,UNAUTHORIZED_ACCESS,203.0.113.10,LOW,Access to a restricted report was denied
+EVS00420039,alice,2026-12-11T02:00:29Z,LOGIN_FAILED,192.168.1.15,LOW,Incorrect password entered
+EVS00420040,emma,2026-12-09T04:59:22Z,LOGIN_FAILED,172.16.4.30,LOW,Sign-in was rejected
+EVS00420041,henry,2026-12-15T17:45:19Z,LOGIN_SUCCESS,192.168.1.10,LOW,User signed in from a known office address
+EVS00420042,david,2026-12-04T04:16:07Z,PASSWORD_CHANGED,10.0.0.21,LOW,Password updated by the account owner
+EVS00420043,henry,2026-12-07T22:21:13Z,PASSWORD_CHANGED,192.168.10.4,LOW,Password updated by the account owner
+EVS00420044,john,2026-12-02T02:40:27Z,LOGIN_SUCCESS,192.168.1.10,LOW,User signed in from a known office address
+EVS00420045,grace,2026-12-05T20:16:10Z,MULTIPLE_FAILED_LOGINS,192.0.2.77,LOW,Repeated failed sign-in attempts were reported by the source system
+EVS00420046,henry,2026-12-01T03:04:56Z,LOGIN_FAILED,10.0.0.21,LOW,Incorrect password entered
+EVS00420047,emma,2026-12-19T17:09:27Z,LOGIN_SUCCESS,192.168.10.4,LOW,User signed in during office hours
+EVS00420048,irene,2026-12-07T21:15:42Z,LOGIN_SUCCESS,10.8.0.14,LOW,User signed in during office hours
+EVS00420049,emma,2026-12-06T05:56:26Z,LOGIN_SUCCESS,192.0.2.77,LOW,User signed in from a known office address
+EVS00420050,alice,2026-12-08T08:10:50Z,UNAUTHORIZED_ACCESS,203.0.113.10,LOW,Access to a restricted report was denied
+EVS00420051,david,2026-12-16T07:12:52Z,LOGIN_SUCCESS,10.1.1.55,LOW,User signed in during office hours
+EVS00420052,david,2026-12-01T21:12:25Z,LOGIN_SUCCESS,192.168.1.15,LOW,User signed in from a known office address
+EVS00420053,alice,2026-12-17T12:43:53Z,PASSWORD_CHANGED,192.168.1.10,LOW,Password updated by the account owner
+EVS00420054,emma,2026-12-19T08:02:06Z,LOGIN_SUCCESS,10.1.1.55,LOW,User signed in from a known office address
+EVS00420055,john,2026-12-17T03:24:57Z,PASSWORD_CHANGED,192.168.10.4,LOW,Password updated by the account owner
+EVS00420056,emma,2026-12-17T17:43:46Z,LOGIN_SUCCESS,172.16.4.30,LOW,User signed in from a known office address
+EVS00420057,henry,2026-12-11T19:20:42Z,LOGIN_SUCCESS,192.168.10.4,LOW,User signed in from a known office address
+EVS00420058,david,2026-12-14T10:25:44Z,UNAUTHORIZED_ACCESS,203.0.113.10,LOW,Access to a restricted admin page was denied
+EVS00420059,irene,2026-12-14T21:24:43Z,LOGIN_SUCCESS,10.0.0.21,LOW,User signed in from a known office address
+EVS00420060,grace,2026-12-18T00:19:18Z,LOGIN_SUCCESS,10.1.1.55,LOW,User signed in from a known office address
+EVS00420061,alice,2026-12-07T16:30:50Z,LOGIN_FAILED,10.0.0.21,LOW,Sign-in was rejected
+EVS00420062,david,2026-12-20T10:05:52Z,LOGIN_FAILED,172.16.4.30,LOW,Incorrect password entered
+EVS00420063,grace,2026-12-05T00:02:15Z,LOGIN_SUCCESS,192.168.1.15,LOW,User signed in from a known office address
+EVS00420064,carol,2026-12-19T06:45:44Z,PASSWORD_CHANGED,10.8.0.14,LOW,Password updated by the account owner
+EVS00420065,john,2026-12-01T03:49:27Z,PASSWORD_CHANGED,172.16.4.12,LOW,Password updated by the account owner
+EVS00420066,grace,2026-12-15T04:51:29Z,LOGIN_SUCCESS,10.1.1.55,LOW,User signed in from a known office address
+EVS00420067,carol,2026-12-15T05:47:55Z,LOGIN_FAILED,192.168.10.4,LOW,Sign-in was rejected
+EVS00420068,grace,2026-12-17T15:40:15Z,MULTIPLE_FAILED_LOGINS,198.51.100.23,LOW,Repeated failed sign-in attempts were reported by the source system
+EVS00420069,henry,2026-12-10T07:17:21Z,SUSPICIOUS_IP_ACTIVITY,198.51.100.23,LOW,Activity seen from a watchlisted address
+EVS00420070,alice,2026-12-05T07:24:44Z,LOGIN_SUCCESS,172.16.4.30,LOW,User signed in from a known office address
+EVS00420071,frank,2026-12-11T17:29:26Z,LOGIN_SUCCESS,198.51.100.23,LOW,User signed in during office hours
+EVS00420072,david,2026-12-19T12:30:00Z,MULTIPLE_FAILED_LOGINS,198.51.100.23,LOW,Repeated failed sign-in attempts were reported by the source system
+EVS00420073,grace,2026-12-18T23:47:34Z,LOGIN_SUCCESS,172.16.4.30,LOW,User signed in during office hours
+EVS00420074,bob,2026-12-14T15:01:24Z,LOGIN_SUCCESS,10.8.0.14,LOW,User signed in from a known office address
+EVS00420075,alice,2026-12-20T17:01:58Z,LOGIN_SUCCESS,192.168.1.10,LOW,User signed in from a known office address
+EVS00420076,grace,2026-12-15T05:03:16Z,LOGIN_SUCCESS,172.16.4.30,LOW,User signed in from a known office address
+EVS00420077,grace,2026-12-13T08:48:53Z,LOGIN_SUCCESS,192.168.1.15,LOW,User signed in during office hours
+EVS00420078,alice,2026-12-18T01:22:14Z,SUSPICIOUS_IP_ACTIVITY,192.0.2.77,LOW,Activity seen from a watchlisted address
+EVS00420079,irene,2026-12-01T07:12:53Z,MULTIPLE_FAILED_LOGINS,203.0.113.50,LOW,Repeated failed sign-in attempts were reported by the source system
+EVS00420080,grace,2026-12-05T15:42:07Z,LOGIN_SUCCESS,172.16.4.30,LOW,User signed in from a known office address
+EVS00420081,alice,2026-12-12T05:38:38Z,MULTIPLE_FAILED_LOGINS,192.0.2.77,LOW,Repeated failed sign-in attempts were reported by the source system
+EVS00420082,frank,2026-12-04T18:01:59Z,LOGIN_SUCCESS,10.8.0.14,LOW,User signed in during office hours
+EVS00420083,irene,2026-12-19T22:53:40Z,LOGIN_SUCCESS,192.168.10.4,LOW,User signed in during office hours
+EVS00420084,henry,2026-12-02T11:34:27Z,LOGIN_FAILED,192.168.1.15,LOW,Sign-in was rejected
+EVS00420085,bob,2026-12-14T15:06:27Z,LOGIN_SUCCESS,172.16.4.12,LOW,User signed in from a known office address
+EVS00420086,grace,2026-12-17T20:17:39Z,LOGIN_SUCCESS,172.16.4.12,LOW,User signed in from a known office address
+EVS00420087,alice,2026-12-19T08:20:54Z,SUSPICIOUS_IP_ACTIVITY,203.0.113.50,LOW,Activity seen from a watchlisted address
+EVS00420088,john,2026-12-08T14:36:39Z,LOGIN_FAILED,10.1.1.55,LOW,Sign-in was rejected
+EVS00420089,david,2026-12-06T15:13:22Z,LOGIN_SUCCESS,10.1.1.55,LOW,User signed in from a known office address
+EVS00420090,grace,2026-12-01T16:12:05Z,LOGIN_FAILED,10.8.0.14,LOW,Incorrect password entered
+EVS00420091,grace,2026-12-16T20:45:31Z,UNAUTHORIZED_ACCESS,203.0.113.10,LOW,Access to a restricted admin page was denied
+EVS00420092,grace,2026-12-10T07:25:44Z,LOGIN_SUCCESS,10.1.1.55,LOW,User signed in from a known office address
+EVS00420093,david,2026-12-18T10:22:44Z,LOGIN_SUCCESS,192.168.10.4,LOW,User signed in during office hours
+EVS00420094,carol,2026-12-07T10:07:47Z,LOGIN_SUCCESS,10.0.0.21,LOW,User signed in during office hours
+EVS00420095,irene,2026-12-16T08:46:37Z,SUSPICIOUS_IP_ACTIVITY,192.0.2.77,LOW,Activity seen from a watchlisted address
+EVS00420096,henry,2026-12-07T09:14:23Z,LOGIN_SUCCESS,192.168.1.10,LOW,User signed in during office hours
+EVS00420097,grace,2026-12-02T01:35:18Z,LOGIN_SUCCESS,10.0.0.21,LOW,User signed in during office hours
+EVS00420098,john,2026-12-19T09:30:30Z,LOGIN_SUCCESS,10.0.0.21,LOW,User signed in from a known office address
+EVS00420099,john,2026-12-04T02:25:31Z,LOGIN_FAILED,192.0.2.77,LOW,Incorrect password entered
+EVS00420100,irene,2026-12-19T09:05:15Z,LOGIN_SUCCESS,10.8.0.14,LOW,User signed in during office hours

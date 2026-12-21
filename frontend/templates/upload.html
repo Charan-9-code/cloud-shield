@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block title %}Upload logs · CC0502{% endblock %}
+{% block content %}
+  <div class="topbar">
+    <div>
+      <h2>Upload security logs</h2>
+      <p class="muted">CSV and JSON files are parsed, validated, normalized, detected, stored, and alerted in one request.</p>
+    </div>
+  </div>
+  <section class="panel stack">
+    <div class="actions">
+      <label>Log file
+        <input id="logFile" type="file" accept=".csv,.json,text/csv,application/json">
+      </label>
+      <label style="flex-direction: row; align-items: center; gap: 8px; padding-bottom: 8px;">
+        <input id="replaceDataset" type="checkbox" style="min-width: auto; width: 16px; height: 16px;">
+        Replace existing CSV dataset
+      </label>
+      <button id="uploadButton" type="button">Upload and process</button>
+      <button id="resetDatasetButton" class="secondary" type="button">Reset to sample data</button>
+      <a class="button secondary" href="/api/logs/sample.csv">Download sample CSV</a>
+      <a class="button secondary" href="/api/logs/sample.json">Download sample JSON</a>
+    </div>
+    <div>
+      <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+      <p id="progressLabel" class="muted">Waiting for a file.</p>
+    </div>
+  </section>
+  <section class="panel" style="margin-top: 14px;">
+    <h3>Generate synthetic events</h3>
+    <p class="muted">Seed 42 with 120 events matches the sample files. Generating the same seed again reports duplicates and does not send a second notification.</p>
+    <div class="actions">
+      <label>Count
+        <input id="eventCount" type="number" min="1" max="500" value="120">
+      </label>
+      <label>Seed
+        <input id="eventSeed" type="number" min="0" value="42">
+      </label>
+      <button id="generateButton" type="button">Generate and store</button>
+    </div>
+  </section>
+  <section id="resultPanel" class="hidden" style="margin-top: 14px;">
+    <div id="resultSummary" class="cards"></div>
+    <div class="panel" style="margin-top: 14px;">
+      <h3>Processing errors</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Record</th><th>Event ID</th><th>Message</th></tr></thead>
+          <tbody id="errorRows"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+{% endblock %}
+{% block scripts %}
+  <script src="{{ url_for('static', filename='js/upload.js') }}"></script>
+{% endblock %}

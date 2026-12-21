@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+{% block title %}IP Location Map · CC0502{% endblock %}
+{% block content %}
+  <div class="topbar">
+    <div>
+      <h2>IP address location map</h2>
+      <p class="muted">
+        Approximate IP geolocation via MaxMind GeoLite2 for public IPs. Private, loopback, and reserved synthetic IPs
+        are never geolocated externally and are mapped to clearly labelled simulated Indian locations.
+      </p>
+    </div>
+  </div>
+  <section class="cards cards-4" style="margin-bottom: 14px;">
+    <article class="card"><span>Mapped events</span><strong id="geoMapped">–</strong></article>
+    <article class="card"><span>Simulated locations</span><strong id="geoSimulated">–</strong></article>
+    <article class="card"><span>GeoLite2 approximate</span><strong id="geoReal">–</strong></article>
+    <article class="card"><span>Map locations</span><strong id="geoMarkers">–</strong></article>
+  </section>
+  <section class="panel">
+    <div class="filters">
+      <label>User ID
+        <input id="user_id" placeholder="e.g. alice">
+      </label>
+      <label>Severity
+        <select id="severity">
+          <option value="">All severities</option>
+          <option>LOW</option>
+          <option>MEDIUM</option>
+          <option>HIGH</option>
+          <option>CRITICAL</option>
+        </select>
+      </label>
+      <label>From <input id="start" type="date"></label>
+      <label>To <input id="end" type="date"></label>
+      <button id="applyFilters" type="button">Apply</button>
+      <button id="clearFilters" class="secondary" type="button">Clear</button>
+    </div>
+  </section>
+  <section class="panel" style="margin-top: 14px;">
+    <div id="geoMap"></div>
+    <p id="geoNotice" class="muted" style="margin-top: 8px;">Click a marker to inspect IP addresses, users, event types, severities, and timestamps.</p>
+  </section>
+  <section class="panel" style="margin-top: 14px;">
+    <h3>Location summary</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Location</th><th>Source</th><th>Events</th><th>Max severity</th><th>Sample IPs</th><th></th></tr>
+        </thead>
+        <tbody id="locationRows"></tbody>
+      </table>
+    </div>
+  </section>
+  <section id="locationDetailPanel" class="panel hidden" style="margin-top: 14px;">
+    <h3 id="locationDetailTitle">Location events</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Timestamp</th><th>IP address</th><th>User</th><th>Event type</th><th>Severity</th><th>Description</th></tr>
+        </thead>
+        <tbody id="locationEventRows"></tbody>
+      </table>
+    </div>
+  </section>
+{% endblock %}
+{% block scripts %}
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="{{ url_for('static', filename='js/geomap.js') }}"></script>
+{% endblock %}

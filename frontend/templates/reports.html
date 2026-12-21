@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+{% block title %}Reports · CC0502{% endblock %}
+{% block content %}
+  <div class="topbar">
+    <div>
+      <h2>Security activity reports</h2>
+      <p class="muted">Generate a multi-page PDF incident report directly from the CSV log store.</p>
+    </div>
+  </div>
+  <section class="panel stack">
+    <div class="filters">
+      <label>Reporting period
+        <select id="period">
+          <option value="all" selected>All available events</option>
+          <option value="24h">Last 24 hours</option>
+          <option value="7d">Last 7 days</option>
+          <option value="30d">Last 30 days</option>
+          <option value="custom">Custom date range</option>
+        </select>
+      </label>
+      <label id="startWrap" class="hidden">From
+        <input id="start" type="date">
+      </label>
+      <label id="endWrap" class="hidden">To
+        <input id="end" type="date">
+      </label>
+      <label>User ID
+        <select id="user_id"><option value="">All users</option></select>
+      </label>
+      <label>Event type
+        <select id="event_type">
+          <option value="">All types</option>
+          <option>LOGIN_SUCCESS</option>
+          <option>LOGIN_FAILED</option>
+          <option>PASSWORD_CHANGED</option>
+          <option>UNAUTHORIZED_ACCESS</option>
+          <option>SUSPICIOUS_IP_ACTIVITY</option>
+          <option>MULTIPLE_FAILED_LOGINS</option>
+        </select>
+      </label>
+      <label>Severity
+        <select id="severity">
+          <option value="">All severities</option>
+          <option>LOW</option>
+          <option>MEDIUM</option>
+          <option>HIGH</option>
+          <option>CRITICAL</option>
+        </select>
+      </label>
+    </div>
+    <div class="actions">
+      <button id="generatePdfButton" type="button">Generate PDF</button>
+      <span id="reportStatus" class="muted"></span>
+    </div>
+    <p id="reportError" class="error-text"></p>
+  </section>
+  <section class="panel" style="margin-top: 14px;">
+    <h3>Included report sections</h3>
+    <p class="muted">
+      1. Report Cover · 2. Executive Summary · 3. Security Event Distribution Chart ·
+      4. Recent Security Activities · 5. Suspicious Activity Analysis · 6. User Activity Summary ·
+      7. Alert Summary · 8. Conclusion
+    </p>
+  </section>
+{% endblock %}
+{% block scripts %}
+  <script src="{{ url_for('static', filename='js/reports.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,13 @@
+[Unit]
+Description=CC0502 security log viewer
+After=network.target
+
+[Service]
+User=ec2-user
+WorkingDirectory=/opt/cc0502
+EnvironmentFile=/opt/cc0502/.env
+ExecStart=/opt/cc0502/.venv/bin/gunicorn --workers 2 --bind 0.0.0.0:5000 backend.wsgi:app
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

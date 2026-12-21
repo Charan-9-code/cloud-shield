@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+{% block title %}ML Detection · CC0502{% endblock %}
+{% block content %}
+  <div class="topbar">
+    <div>
+      <h2>Explainable Random Forest ML detection</h2>
+      <p class="muted">Compares Random Forest anomaly predictions and confidence against synthetic/rule-based labels, with transparent feature explanations.</p>
+    </div>
+  </div>
+  <section class="panel" style="margin-bottom: 14px;">
+    <h3>Model summary &amp; feature importances</h3>
+    <p id="modelMeta" class="muted">Loading Random Forest model…</p>
+    <div id="featureImportances" class="actions"></div>
+  </section>
+  <section class="panel">
+    <div class="filters">
+      <label>Search
+        <input id="q" placeholder="Event ID, user, IP…">
+      </label>
+      <label>User ID
+        <input id="user_id" placeholder="e.g. alice">
+      </label>
+      <label>ML Prediction
+        <select id="prediction">
+          <option value="">All predictions</option>
+          <option>SUSPICIOUS</option>
+          <option>NORMAL</option>
+        </select>
+      </label>
+      <label>Ground-truth severity
+        <select id="severity">
+          <option value="">All severities</option>
+          <option>LOW</option>
+          <option>MEDIUM</option>
+          <option>HIGH</option>
+          <option>CRITICAL</option>
+        </select>
+      </label>
+      <button id="applyFilters" type="button">Apply</button>
+      <button id="clearFilters" class="secondary" type="button">Clear</button>
+    </div>
+  </section>
+  <section class="panel" style="margin-top: 14px;">
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Timestamp</th><th>Event ID</th><th>User</th><th>Event type</th>
+            <th>ML Prediction</th><th>Confidence</th><th>Synthetic/Rule Label</th><th>Risk</th><th></th>
+          </tr>
+        </thead>
+        <tbody id="mlRows"></tbody>
+      </table>
+    </div>
+    <div class="pager">
+      <button id="prevPage" class="secondary" type="button">Previous</button>
+      <button id="nextPage" class="secondary" type="button">Next</button>
+    </div>
+  </section>
+  <section id="explainPanel" class="panel hidden" style="margin-top: 14px;">
+    <h3 id="explainTitle">Prediction explanation</h3>
+    <p id="explainMethod" class="muted"></p>
+    <ul id="explainReasons"></ul>
+    <h4>Extracted feature values</h4>
+    <pre id="explainFeatures">{}</pre>
+  </section>
+{% endblock %}
+{% block scripts %}
+  <script src="{{ url_for('static', filename='js/ml.js') }}"></script>
+{% endblock %}

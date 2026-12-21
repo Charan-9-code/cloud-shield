@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+{% block title %}Security Heatmap · CC0502{% endblock %}
+{% block content %}
+  <div class="topbar">
+    <div>
+      <h2>Security activity heatmap</h2>
+      <p class="muted">7 days × 24 UTC hourly intervals. Click any cell to inspect the underlying normal and suspicious events.</p>
+    </div>
+  </div>
+  <section class="cards cards-4" style="margin-bottom: 14px;">
+    <article class="card"><span>Filtered events</span><strong id="hmTotal">–</strong></article>
+    <article class="card"><span>Normal events</span><strong id="hmNormal">–</strong></article>
+    <article class="card high"><span>Suspicious events</span><strong id="hmSuspicious">–</strong></article>
+    <article class="card"><span>Peak hour count</span><strong id="hmPeak">–</strong></article>
+  </section>
+  <section class="panel">
+    <div class="filters">
+      <label>User ID
+        <input id="user_id" placeholder="e.g. alice">
+      </label>
+      <label>Event type
+        <select id="event_type">
+          <option value="">All types</option>
+          <option>LOGIN_SUCCESS</option>
+          <option>LOGIN_FAILED</option>
+          <option>PASSWORD_CHANGED</option>
+          <option>UNAUTHORIZED_ACCESS</option>
+          <option>SUSPICIOUS_IP_ACTIVITY</option>
+          <option>MULTIPLE_FAILED_LOGINS</option>
+        </select>
+      </label>
+      <label>Severity
+        <select id="severity">
+          <option value="">All severities</option>
+          <option>LOW</option>
+          <option>MEDIUM</option>
+          <option>HIGH</option>
+          <option>CRITICAL</option>
+        </select>
+      </label>
+      <label>From <input id="start" type="date"></label>
+      <label>To <input id="end" type="date"></label>
+      <label>View mode
+        <select id="viewMode">
+          <option value="total">All events</option>
+          <option value="suspicious">Suspicious only</option>
+          <option value="normal">Normal only</option>
+        </select>
+      </label>
+      <button id="applyFilters" type="button">Apply</button>
+      <button id="clearFilters" class="secondary" type="button">Clear</button>
+    </div>
+  </section>
+  <section class="panel" style="margin-top: 14px;">
+    <h3>UTC Weekly Activity Grid (Mon–Sun × 00:00–23:59 UTC)</h3>
+    <p id="heatmapStatus" class="muted">Loading security activity heatmap…</p>
+    <div id="heatmapGrid" class="heatmap-grid"></div>
+  </section>
+  <section id="cellPanel" class="panel hidden" style="margin-top: 14px;">
+    <h3 id="cellTitle">Selected interval events</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Timestamp</th><th>Event ID</th><th>User ID</th><th>Event type</th>
+            <th>IP address</th><th>Severity</th><th>Description</th>
+          </tr>
+        </thead>
+        <tbody id="cellRows"></tbody>
+      </table>
+    </div>
+  </section>
+{% endblock %}
+{% block scripts %}
+  <script src="{{ url_for('static', filename='js/heatmap.js') }}"></script>
+{% endblock %}

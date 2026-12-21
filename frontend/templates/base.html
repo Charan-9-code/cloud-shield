@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="csrf-token" content="{{ csrf_token }}">
+  <title>{% block title %}CC0502{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css', v='7') }}">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">CC</div>
+        <div>
+          <h1>CC0502</h1>
+          <p>Security log viewer</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <a class="{{ 'active' if active == 'dashboard' else '' }}" href="/dashboard">Dashboard</a>
+        <a class="{{ 'active' if active == 'upload' else '' }}" href="/upload">Upload logs</a>
+        <a class="{{ 'active' if active == 'timeline' else '' }}" href="/timeline">Timeline</a>
+        <a class="{{ 'active' if active == 'incidents' else '' }}" href="/incidents">Incident Correlation</a>
+        <a class="{{ 'active' if active == 'behavior' else '' }}" href="/behavior">User Behaviour</a>
+        <a class="{{ 'active' if active == 'ml' else '' }}" href="/ml">ML Detection</a>
+        <a class="{{ 'active' if active == 'heatmap' else '' }}" href="/heatmap">Security Heatmap</a>
+        <a class="{{ 'active' if active == 'geomap' else '' }}" href="/geo-map">IP Location Map</a>
+        <a class="{{ 'active' if active == 'alerts' else '' }}" href="/alerts">Alerts</a>
+        <a class="{{ 'active' if active == 'reports' else '' }}" href="/reports">Reports</a>
+        <button id="logoutButton" class="secondary" type="button">Sign out</button>
+      </nav>
+      <div class="sidebar-foot">
+        Signed in as {{ current_user }}<br>
+        <span id="runtimeBadge">Checking runtime…</span>
+      </div>
+    </aside>
+    <main class="main">
+      {% block content %}{% endblock %}
+    </main>
+  </div>
+  <div id="toast" class="toast hidden" role="status"></div>
+  <script src="{{ url_for('static', filename='js/common.js', v='5') }}"></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

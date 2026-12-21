@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% block title %}Dashboard · CC0502{% endblock %}
+{% block content %}
+  <div class="topbar">
+    <div>
+      <h2>Security dashboard</h2>
+      <p class="muted">Live security monitoring backed by CSV / DynamoDB summary analytics.</p>
+    </div>
+    <div class="actions" style="align-items: center;">
+      <span id="liveIndicator" class="live-pill"><span class="live-dot"></span> LIVE MONITORING</span>
+      <span id="lastUpdated" class="muted mono">Updated: –</span>
+      <button id="toggleLiveButton" class="secondary" type="button">Pause Live</button>
+      <button id="quickReportButton" class="secondary" type="button">Generate Security Report</button>
+      <a class="button" href="/upload">Upload or generate logs</a>
+    </div>
+  </div>
+  <section class="cards">
+    <article class="card"><span>Total events</span><strong id="totalEvents">–</strong></article>
+    <article class="card"><span>Successful logins</span><strong id="loginSuccess">–</strong></article>
+    <article class="card"><span>Failed logins</span><strong id="loginFailed">–</strong></article>
+    <article class="card high"><span>HIGH events</span><strong id="highEvents">–</strong></article>
+    <article class="card critical"><span>CRITICAL events</span><strong id="criticalEvents">–</strong></article>
+  </section>
+  <section class="cards cards-4" style="margin-top: 14px;">
+    <article class="card"><span>Correlated incidents</span><strong id="totalIncidents">–</strong></article>
+    <article class="card"><span>Suspicious users</span><strong id="suspiciousUsers">–</strong></article>
+    <article class="card high"><span>High-risk incidents</span><strong id="highRiskIncidents">–</strong></article>
+    <article class="card critical"><span>ML anomalies</span><strong id="mlAnomalies">–</strong></article>
+  </section>
+  <section class="grid-2">
+    <div class="panel">
+      <h3>Recent security activity</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Time</th><th>User</th><th>Type</th><th>Severity</th><th></th></tr></thead>
+          <tbody id="recentEvents"></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="panel">
+      <h3>Recent alerts <span id="alertCount" class="badge">0 alerts</span></h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Time</th><th>User</th><th>Severity</th><th>Notification</th></tr></thead>
+          <tbody id="recentAlerts"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+  <section class="charts">
+    <div class="panel"><h3>Severity distribution</h3><canvas id="severityChart"></canvas></div>
+    <div class="panel"><h3>Successful versus failed logins</h3><canvas id="loginChart"></canvas></div>
+    <div class="panel"><h3>Events over time</h3><canvas id="trendChart"></canvas></div>
+    <div class="panel"><h3>Event types</h3><canvas id="typeChart"></canvas></div>
+  </section>
+{% endblock %}
+{% block scripts %}
+  <script src="{{ url_for('static', filename='js/dashboard.js', v='7') }}"></script>
+{% endblock %}

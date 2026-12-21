@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in · CC0502</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css', v='6') }}">
+</head>
+<body>
+  <div class="login-wrap">
+    <form id="loginForm" class="card login-card stack">
+      <div class="brand">
+        <div class="brand-mark">CC</div>
+        <div>
+          <h2>Security log viewer</h2>
+          <p class="muted">Administrator sign in</p>
+        </div>
+      </div>
+      <p id="runtimeBadge" class="badge">Checking runtime…</p>
+      <label>Username
+        <input id="username" name="username" autocomplete="username" required>
+      </label>
+      <label>Password
+        <input id="password" name="password" type="password" autocomplete="current-password" required>
+      </label>
+      <p id="loginError" class="error-text"></p>
+      <button type="submit">Sign in</button>
+    </form>
+  </div>
+  <script src="{{ url_for('static', filename='js/common.js') }}"></script>
+  <script>
+    document.getElementById("loginForm").addEventListener("submit", async function (event) {
+      event.preventDefault();
+      const error = document.getElementById("loginError");
+      error.textContent = "";
+      try {
+        const response = await fetch("/api/auth/login", {
+          method: "POST",
+          credentials: "same-origin",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            username: document.getElementById("username").value,
+            password: document.getElementById("password").value
+          })
+        });
+        const data = await response.json();
+        if (!response.ok) {
+          error.textContent = data.error || "Sign in failed.";
+          return;
+        }
+        window.location = "/dashboard";
+      } catch (failure) {
+        error.textContent = "Sign in failed.";
+      }
+    });
+  </script>
+</body>
+</html>

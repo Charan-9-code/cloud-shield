@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block title %}Alerts · CC0502{% endblock %}
+{% block content %}
+  <div class="topbar">
+    <div>
+      <h2>Alert history</h2>
+      <p class="muted">Sent means SNS accepted the publish. Disabled means SNS was not configured. Failed means the publish was attempted and did not succeed.</p>
+    </div>
+  </div>
+  <section class="panel">
+    <div class="filters">
+      <label>Severity
+        <select id="severity">
+          <option value="">All</option>
+          <option>HIGH</option>
+          <option>CRITICAL</option>
+        </select>
+      </label>
+      <label>From <input id="start" type="date"></label>
+      <label>To <input id="end" type="date"></label>
+      <button id="applyFilters" type="button">Apply</button>
+    </div>
+  </section>
+  <section class="panel" style="margin-top: 14px;">
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Alert ID</th><th>Event ID</th><th>User ID</th><th>Severity</th>
+            <th>Message</th><th>Timestamp</th><th>Notification</th>
+          </tr>
+        </thead>
+        <tbody id="alertRows"></tbody>
+      </table>
+    </div>
+    <div class="pager">
+      <button id="prevPage" class="secondary" type="button">Previous</button>
+      <button id="nextPage" class="secondary" type="button">Next</button>
+    </div>
+  </section>
+{% endblock %}
+{% block scripts %}
+  <script src="{{ url_for('static', filename='js/alerts.js') }}"></script>
+{% endblock %}

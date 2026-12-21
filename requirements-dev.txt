@@ -1,0 +1,3 @@
+-r requirements.txt
+pytest>=8.0,<9
+moto>=5.0,<6
